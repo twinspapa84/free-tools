@@ -6,7 +6,7 @@
 ## 들어 있는 것
 
 ### 1. 세차장 CRM 현황표 (Excel)
-- 내려받기: [세차장_CRM_무료배포판.xlsx](https://github.com/twinspapa84/free-tools/releases/latest/download/세차장_CRM_무료배포판.xlsx) (또는 [Releases](../../releases/latest) 페이지)
+- 내려받기: [carwash-crm-v1.0.xlsx](https://github.com/twinspapa84/free-tools/releases/latest/download/carwash-crm-v1.0.xlsx) (또는 [Releases](../../releases/latest) 페이지)
 - 미리보기: [preview.png](carwash-crm/preview.png)
 - 사용법: [carwash-crm/README.md](carwash-crm/README.md)
 

@@ -8,7 +8,8 @@
 
 ## 내려받기
 
-- [세차장_CRM_무료배포판.xlsx](https://github.com/twinspapa84/free-tools/releases/latest/download/세차장_CRM_무료배포판.xlsx)
+- [carwash-crm-v1.0.xlsx](https://github.com/twinspapa84/free-tools/releases/latest/download/carwash-crm-v1.0.xlsx) (받으시면 세차장_CRM_무료배포판.xlsx와 같은 파일입니다)
+- 저장소 안 파일: [carwash-crm/세차장_CRM_무료배포판.xlsx](https://github.com/twinspapa84/free-tools/blob/main/carwash-crm/%EC%84%B8%EC%B0%A8%EC%9E%A5_CRM_%EB%AC%B4%EB%A3%8C%EB%B0%B0%ED%8F%AC%ED%8C%90.xlsx)
 
 ## 무엇이 되나
 
